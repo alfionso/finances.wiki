@@ -11,12 +11,11 @@ The file docker-compose.yml run finances application and a greenmail server with
 And those are the step to configure Thunderbird:
 * Open preferences and Select add Mail Account
 [[mail1.png]]
-![Preferences](mail1.png)
 * Insert the correct value and click on manual config
-![User values](mail2.png)
+[[mail2.png]]
 * Config server values, re-test and done
-![Server values](mail3.png)
+[[mail3.png]]
 * Accept the certificate
-![Certificate](mail4.png)
+[[mail4.png]]
 * The results
-![Recive mail](mail5.png)
+[[mail5.png]]

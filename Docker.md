@@ -13,7 +13,7 @@ alfionso/finances   latest   383b2ee0460c   11 hours ago        753MB
 ```
 
 Docker composite run the finances application and a greenmail server.
-[docker-compose.yml](/docker/docker-compose.yml)
+[docker-compose.yml](docker/docker-compose.yml)
 
 ```
 cd docker
